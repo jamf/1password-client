@@ -70,7 +70,7 @@ class ManualSignIn(SignIn):
     """
     Class to sign in to 1Password manually, see: https://developer.1password.com/docs/cli/sign-in-manually
 
-    :param account: Shorthand account name for your 1Password account e.g. wandera from wandera.1password.com.
+    :param account: Shorthand account name for your 1Password account e.g. jamf from jamf.1password.com.
         (Optional, default = None)
     :param password: 1Password password. (Optional, default = None)
     """
@@ -129,9 +129,9 @@ class ManualSignIn(SignIn):
         Helper function for user to sign in but allows for three incorrect passwords. If successful signs in and updates
         bash profile, if not raises exception and points user to 1Password support.
 
-        :param account: Shorthand account name for your 1Password account e.g. wandera from wandera.1password.com.
+        :param account: Shorthand account name for your 1Password account e.g. jamf from jamf.1password.com.
             (Optional, default = None)
-        :param domain: Full domain name of 1Password account e.g. wandera.1password.com (Optional, default=None)
+        :param domain: Full domain name of 1Password account e.g. jamf.1password.com (Optional, default=None)
         :param email: Email address of 1Password account (Optional, default=None)
         :param secret_key: Secret key of 1Password account (Optional, default=None)
         :param master_password: Password for 1Password account (Optional, default=None)
@@ -163,9 +163,9 @@ class ManualSignIn(SignIn):
         """
         Helper function to prepare sign in for the user
 
-        :param account: Shorthand name for your 1Password account e.g. wandera from wandera.1password.com
+        :param account: Shorthand name for your 1Password account e.g. jamf from jamf.1password.com
             (Optional, default=None)
-        :param domain: Full domain name of 1Password account e.g. wandera.1password.com (Optional, default=None)
+        :param domain: Full domain name of 1Password account e.g. jamf.1password.com (Optional, default=None)
         :param email: Email address of 1Password account (Optional, default=None)
         :param secret_key: Secret key of 1Password account (Optional, default=None)
         :param master_password: Password for 1Password account (Optional, default=None)
@@ -192,8 +192,8 @@ class ManualSignIn(SignIn):
                     session_dict = bp.get_key_value(self._env_session, fuzzy=True)[0]  # list of dicts from BashProfile
                     account = list(session_dict.keys())[0].split(self._env_session + "_")[1]
                 except AttributeError:
-                    account = input("Please input your 1Password account name e.g. wandera from "
-                                    "wandera.1password.com: ")
+                    account = input("Please input your 1Password account name e.g. jamf from "
+                                    "jamf.1password.com: ")
                 except ValueError:
                     raise ValueError("First signin failed or not executed.")
 
@@ -207,7 +207,7 @@ class AppSignIn(SignIn):
     Class to sign in to 1Password using the 1Password app integration,
     see: https://developer.1password.com/docs/cli/app-integration
 
-    :param account: Shorthand account name for your 1Password account e.g. wandera from wandera.1password.com.
+    :param account: Shorthand account name for your 1Password account e.g. jamf from jamf.1password.com.
         (Optional, default = None)
     """
     def __init__(self, account: str | None = None) -> None:
@@ -243,7 +243,7 @@ class AppSignIn(SignIn):
         """
         Sign in to your 1Password account using the app integration
 
-        :param account: Shorthand account name for your 1Password account e.g. wandera from wandera.1password.com.
+        :param account: Shorthand account name for your 1Password account e.g. jamf from jamf.1password.com.
         (Optional, default = None)
         """
         bash_profile = BashProfile()
