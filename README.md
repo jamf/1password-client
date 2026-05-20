@@ -1,6 +1,5 @@
 # OnePassword python client
-[![PyPi release](https://github.com/wandera/1password-client/actions/workflows/publish-to-pypi.yml/badge.svg?branch=main&event=push)](https://github.com/wandera/1password-client/actions/workflows/publish-to-pypi.yml)
-[![CodeQL](https://github.com/wandera/1password-client/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/wandera/1password-client/actions/workflows/codeql-analysis.yml)
+[![PyPi release](https://github.com/jamf/1password-client/actions/workflows/publish-to-pypi.yml/badge.svg?branch=main&event=push)](https://github.com/jamf/1password-client/actions/workflows/publish-to-pypi.yml)
 
 Python client around the 1Password password manager cli for usage within python code and
 Jupyter Notebooks. Developed by Data Scientists from Jamf.
